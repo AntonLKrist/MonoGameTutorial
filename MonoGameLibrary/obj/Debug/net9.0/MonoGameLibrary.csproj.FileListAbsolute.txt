@@ -1,0 +1,12 @@
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.deps.json
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.dll
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\bin\Debug\net9.0\MonoGameLibrary.pdb
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.csproj.AssemblyReference.cache
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.AssemblyInfoInputs.cache
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.AssemblyInfo.cs
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.dll
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\refint\MonoGameLibrary.dll
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\MonoGameLibrary.pdb
+C:\Users\Anton\Monogametutorial\MonoGameLibrary\obj\Debug\net9.0\ref\MonoGameLibrary.dll
